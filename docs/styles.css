@@ -1048,6 +1048,27 @@ img { max-width: 100%; }
   text-align: right;
 }
 
+.portrait-experience .experience-org {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.32rem;
+  white-space: nowrap;
+}
+
+.portrait-experience .experience-org img {
+  display: block;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 14px;
+  object-fit: contain;
+}
+
+.portrait-experience .experience-org img[src$="lilly-mark.svg"] {
+  width: 18px;
+  flex-basis: 18px;
+}
+
 /*
  * Homepage desktop profile rail
  *
