@@ -1068,8 +1068,8 @@ img { max-width: 100%; }
     margin-left: var(--profile-rail-width);
   }
 
-  .home-profile-layout #quarto-document-content {
-    grid-column: screen-start / screen-end;
+  body.home-profile-layout #quarto-content #quarto-document-content {
+    grid-column: screen-start / screen-end !important;
     max-width: none;
   }
 
