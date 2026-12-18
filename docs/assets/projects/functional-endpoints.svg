@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Functional outcomes with intercurrent events</title>
+  <desc id="desc">Conceptual trajectories showing an intercurrent event and three estimand strategies.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1730"/><stop offset="1" stop-color="#10284a"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="520" rx="28" fill="url(#bg)"/>
+  <g stroke="#284664" stroke-width="2"><path d="M90 410H820"/><path d="M90 410V80"/></g>
+  <path d="M95 360 C220 335 310 270 415 250 S625 150 805 115" fill="none" stroke="#4cc9f0" stroke-width="7" filter="url(#glow)"/>
+  <path d="M95 360 C215 330 315 290 415 245 S625 260 805 305" fill="none" stroke="#94d2bd" stroke-width="6" stroke-dasharray="15 10"/>
+  <path d="M95 360 C215 335 315 278 415 250" fill="none" stroke="#f4f7fb" stroke-width="5"/>
+  <path d="M415 92V410" stroke="#ff8b8b" stroke-width="3" stroke-dasharray="8 9"/>
+  <circle cx="415" cy="250" r="11" fill="#ff8b8b"/>
+  <g font-family="Arial, sans-serif" fill="#c8d3e2"><text x="438" y="106" font-size="24">intercurrent event</text><text x="570" y="135" font-size="21" fill="#4cc9f0">hypothetical</text><text x="620" y="287" font-size="21" fill="#94d2bd">treatment policy</text><text x="230" y="315" font-size="21" fill="#f4f7fb">while on treatment</text><text x="695" y="456" font-size="18">follow-up time</text><text x="35" y="75" font-size="18">functional endpoint</text></g>
+</svg>

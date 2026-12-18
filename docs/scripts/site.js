@@ -1,8 +1,6 @@
 (function () {
   "use strict";
 
-  document.documentElement.classList.add("js-reveal-ready");
-
   function setTheme(theme) {
     document.documentElement.dataset.theme = theme;
     localStorage.setItem("jtk-theme", theme);
@@ -97,7 +95,6 @@
   function initializeSite() {
     installThemeToggle();
     installPublicationFilters();
-    installRevealMotion();
     updateYear();
   }
 

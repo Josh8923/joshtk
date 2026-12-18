@@ -204,12 +204,146 @@ ul.task-list li input[type="checkbox"] {
 <header class="page-hero">
   <div class="page-shell">
     <p class="eyebrow">Research</p>
-    <h1>Research projects</h1>
-    <p class="page-lede">My research includes methodological development and collaborative work in clinical trials, survival analysis, neuroscience, aging, wearable-derived digital biomarkers, and longitudinal health data.</p>
+    <h1>Research</h1>
+    <p class="page-lede">I develop and apply statistical methods for clinical trials and complex biomedical data. The work below is organized by scientific purpose, with manuscript status shown inside the relevant research project rather than repeated as a separate entry.</p>
   </div>
 </header>
 
-<section class="page-section">
+<section class="page-section research-redesign">
+  <div class="page-shell">
+    <div class="research-domains" aria-label="Research areas">
+      <article><span>01</span><h2 class="anchored">Trials and event-time outcomes</h2><p>Adaptive designs, functional endpoints, survival analysis, recurrent events, interval censoring, and estimands.</p></article>
+      <article><span>02</span><h2 class="anchored">Functional and longitudinal signals</h2><p>Methods for wearable and clinical measurements that preserve timing, intensity, variability, and within-person structure.</p></article>
+      <article><span>03</span><h2 class="anchored">Latent states and neurostatistics</h2><p>Hidden and semi-Markov models, competing risks, neuroimaging, cognition, genomics, and Alzheimer’s disease research.</p></article>
+    </div>
+
+    <nav class="research-index" aria-label="Research page sections">
+      <a href="#methodological-work">Methodological work</a>
+      <a href="#applied-studies">Current applied studies</a>
+      <a href="#research-archive">Earlier and continuing work</a>
+    </nav>
+
+    <section class="research-collection" id="methodological-work">
+      <div class="research-section-heading">
+        <div><p class="eyebrow">Methodological work</p><h2 class="anchored">Questions arising from trials and changing processes</h2></div>
+        <p>Each entry identifies the statistical problem, the methodological direction, and its current status. Unpublished manuscripts and internal results are not posted.</p>
+      </div>
+      <div class="research-feature-grid">
+        <article class="research-feature feature-wide">
+          <img src="assets/projects/adaptive-disclosure.svg" alt="Conceptual stepwise sample-size path and information boundary">
+          <div class="research-feature-copy">
+            <p class="research-status">Bristol Myers Squibb research · 2026</p>
+            <h3 class="anchored">Adaptive Clinical-Trial Design and Sample-Size Re-estimation</h3>
+            <p>A simulation-based research program comparing fixed, group-sequential, sample-size re-estimation, hybrid, and enrichment strategies under common clinical-development assumptions.</p>
+            <div class="research-output">
+              <span>Methodological manuscript in preparation</span>
+              <strong>Operational Information Disclosure in Adaptive Clinical Trials: An Information-Theoretic Framework for Stepwise Sample-Size Re-estimation</strong>
+              <p>The manuscript studies how operationally visible sample-size changes can reveal confidential interim information and develops stepwise rules that balance information protection with enrollment efficiency.</p>
+            </div>
+            <div class="tag-row"><span>Adaptive trials</span><span>Sample-size re-estimation</span><span>Information disclosure</span></div>
+          </div>
+        </article>
+
+        <article class="research-feature">
+          <img src="assets/projects/functional-endpoints.svg" alt="Conceptual functional endpoint trajectories with an intercurrent event">
+          <div class="research-feature-copy">
+            <p class="research-status">Ongoing methodological research</p>
+            <h3 class="anchored">Estimating Treatment Effects on Functional Outcomes with Intercurrent Events in Randomized Trials</h3>
+            <p>Methodological research on curve-valued trial endpoints when treatment discontinuation, rescue therapy, or another intercurrent event changes the observed trajectory. The work considers hypothetical, treatment-policy, and while-on-treatment estimand strategies.</p>
+            <div class="tag-row"><span>Functional endpoints</span><span>Estimands</span><span>Intercurrent events</span></div>
+          </div>
+        </article>
+
+        <article class="research-feature">
+          <img src="assets/projects/mosquito-hmm-public.svg" alt="Conceptual surveillance signals and changing arbovirus activity states">
+          <div class="research-feature-copy">
+            <p class="research-status status-review">Manuscript under review</p>
+            <h3 class="anchored">A Covariate-Dependent Hidden Markov Model for Characterizing Arbovirus Activity Dynamics Using Mosquito Abundance and Social Media Signals</h3>
+            <p>A covariate-dependent hidden Markov model for characterizing transitions in arbovirus activity using longitudinal virus surveillance, mosquito abundance, and mosquito-related social media signals.</p>
+            <div class="tag-row"><span>Hidden Markov models</span><span>Arbovirus surveillance</span><span>Temporal data</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="research-collection" id="applied-studies">
+      <div class="research-section-heading">
+        <div><p class="eyebrow">Current applied studies</p><h2 class="anchored">Digital biomarkers, neurocognitive health, and clinical outcomes</h2></div>
+        <p>These studies use established or developing methodology to address clearly defined biomedical questions. Language is intentionally limited to information appropriate for public release.</p>
+      </div>
+      <div class="research-feature-grid">
+        <article class="research-feature">
+          <img src="assets/projects/wearable-dementia.svg" alt="Conceptual heart-rate and daily step profiles">
+          <div class="research-feature-copy">
+            <p class="research-status">Manuscript in preparation</p>
+            <h3 class="anchored">Heart-Rate Dynamics and Daily Step Patterns in Dementia and Mild Cognitive Impairment in the All of Us Research Program</h3>
+            <p>Examines how 24-hour heart-rate and step-count profiles, signal intensity, and within-person variability are associated with diagnosis-defined dementia and mild cognitive impairment among adults aged 50 years and older.</p>
+            <div class="tag-row"><span>All of Us</span><span>Wearable data</span><span>Digital biomarkers</span></div>
+          </div>
+        </article>
+
+        <article class="research-feature">
+          <img src="assets/projects/diurnal-albuminuria.svg" alt="Conceptual glucose, heart-rate, and physical-activity profiles">
+          <div class="research-feature-copy">
+            <p class="research-status">Manuscript in preparation</p>
+            <h3 class="anchored">Joint Diurnal Glucose, Heart Rate, and Physical Activity Profiles as Candidate Digital Biomarkers of Albuminuria Across the Type 2 Diabetes Spectrum</h3>
+            <p>Investigates whether seven-day diurnal glucose, heart-rate, and physical-activity profiles are associated with albuminuria using joint functional regression and functional principal component analysis.</p>
+            <div class="tag-row"><span>Functional data</span><span>Diabetes</span><span>Albuminuria</span></div>
+          </div>
+        </article>
+
+        <article class="research-feature">
+          <img src="assets/projects/music-mortality.svg" alt="Conceptual heart-rate states and cause-specific event pathways">
+          <div class="research-feature-copy">
+            <p class="research-status">Ongoing research project</p>
+            <h3 class="anchored">Hidden Markov and Functional Cox Modeling of Daily Heart Rate and Cause-Specific Mortality in Chronic Heart Failure</h3>
+            <p>Combines patient-specific hidden Markov models with cause-specific and functional Cox regression to study whether daily heart-rate states and their timing are associated with sudden cardiac death and pump-failure death in the MUSIC cohort.</p>
+            <div class="tag-row"><span>Heart failure</span><span>Functional survival</span><span>Hidden Markov models</span></div>
+          </div>
+        </article>
+
+        <article class="research-feature compact-feature">
+          <img src="assets/projects/all-of-us-genomics.svg" alt="Conceptual genomic and neurocognitive research graphic">
+          <div class="research-feature-copy">
+            <p class="research-status">CHQ Junior Scholar research · 2026 to 2027</p>
+            <h3 class="anchored">Genomic Variation Associated With Alzheimer’s Disease and Neurocognitive Dysfunction in the All of Us Research Program</h3>
+            <p>Research examining genomic variation associated with Alzheimer’s disease and neurocognitive dysfunction under the mentorship of Kesheng Wang, PhD, and Xueying Yang, PhD.</p>
+            <div class="card-links"><a href="https://chq.sc.edu/junior-scholar-program/" target="_blank" rel="noreferrer">Program page ↗</a><a href="https://allofus.nih.gov/" target="_blank" rel="noreferrer">All of Us ↗</a></div>
+          </div>
+        </article>
+
+        <article class="research-feature compact-feature">
+          <img src="assets/projects/icings-fam-dyads.svg" alt="Conceptual survivor and care-partner dyad graphic">
+          <div class="research-feature-copy">
+            <p class="research-status">Collaborative research · 2026 to present</p>
+            <h3 class="anchored">COVID-19 Survivor and Care-Partner Dyadic Research</h3>
+            <p>Serving as an assistant biostatistician for the iCINGS FAM study in the College of Nursing, with analyses focused on survivor and care-partner dyads, family functioning, quality of life, chronic-disease management, and recovery following COVID-19.</p>
+            <div class="card-links"><a href="https://sc.edu/study/colleges_schools/nursing/research/current_research/icingsfam.php" target="_blank" rel="noreferrer">Study page ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="research-collection archive-section" id="research-archive">
+      <div class="research-section-heading">
+        <div><p class="eyebrow">Earlier and continuing work</p><h2 class="anchored">Research archive</h2></div>
+        <p>Completed and continuing projects are listed once, with links only when a public paper, presentation, application, or project record is available.</p>
+      </div>
+      <div class="research-archive-list">
+        <article><div><span>Methodology</span><h3 class="anchored">Orthogonal Estimation of Recurrent Event Treatment Effects with Terminal Events</h3></div><p>Survival-standardized estimands and influence-function-based inference for recurrent outcomes affected by a terminal event.</p><a href="https://drive.google.com/file/d/1aC86ZGDGAsAY_9rqKewwN1mkN_UC_NDX/view?usp=drive_link" target="_blank" rel="noreferrer">Link ↗</a></article>
+        <article><div><span>Methodology</span><h3 class="anchored">Robust Survival Estimation under Interval Censoring</h3></div><p>Comparative evaluation of distribution-free, parametric, and Bayesian survival estimators under interval censoring.</p><a href="https://arxiv.org/html/2509.02634v1" target="_blank" rel="noreferrer">Link ↗</a></article>
+        <article><div><span>Neuroimaging</span><h3 class="anchored">Timing of First Neuroimaging in Alzheimer’s Disease</h3></div><p>Competing-risk analysis of time to first magnetic resonance imaging or positron emission tomography scan.</p><a href="https://rxdow6-josh-korley.shinyapps.io/shinny_app/" target="_blank" rel="noreferrer">Tool ↗</a></article>
+        <article><div><span>Cognitive aging</span><h3 class="anchored">Wearable Activity Patterns and Cognitive Impairment</h3></div><p>Functional and distributional analysis of daily physical activity patterns in the National Health and Aging Trends Study.</p></article>
+        <article><div><span>Clinical trials</span><h3 class="anchored">Bayesian Adaptive Dose Finding in a Phase II Psoriasis Trial</h3></div><p>Adaptive dose selection under missing data and intercurrent events in a simulated Phase II study.</p><a href="https://events.stat.uconn.edu/SIP2025/posters2025.html" target="_blank" rel="noreferrer">Link ↗</a></article>
+        <article><div><span>Oncology</span><h3 class="anchored">Individualized Treatment Effects in Advanced Prostate Cancer</h3></div><p>Causal-survival analysis of treatment-effect heterogeneity for risk-guided therapy.</p><a href="https://arxiv.org/abs/2508.16894" target="_blank" rel="noreferrer">Link ↗</a></article>
+        <article><div><span>Population health</span><h3 class="anchored">Forecasting Lung Cancer Mortality</h3></div><p>Comparison of time-series models for United States lung cancer mortality.</p><a href="https://arxiv.org/abs/2508.16052" target="_blank" rel="noreferrer">Link ↗</a></article>
+        <article><div><span>Longitudinal health</span><h3 class="anchored">Antiretroviral Therapy and CD4 Trajectories</h3></div><p>Longitudinal modeling of treatment response in small and unbalanced studies of human immunodeficiency virus.</p></article>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section class="page-section legacy-research" hidden aria-hidden="true">
   <div class="page-shell">
     <div class="section-heading-row research-program-heading reveal">
       <h2 class="anchored">Research interests</h2>
@@ -240,7 +374,7 @@ ul.task-list li input[type="checkbox"] {
 
         <article class="project-card reveal">
           <div class="project-image"><img src="assets/projects/virus-states.svg" alt=""><span>Bayesian latent-state modeling</span></div>
-          <div class="project-body"><p class="card-meta">USC · Manuscript in preparation · 2026</p><h2 class="anchored">Covariate-Dependent Hidden Markov Modeling of Virus Activity Dynamics</h2><p>A flexible latent-state framework for characterizing changes in virus activity using mosquito abundance and social media signals.</p><details><summary>Methods and scope</summary><p>Covariate-dependent transition probabilities, hidden-state inference, temporal dynamics, mosquito abundance, and auxiliary population signals.</p></details><div class="tag-row"><span>Hidden Markov models</span><span>Bayesian modeling</span><span>Temporal data</span></div></div>
+          <div class="project-body"><p class="card-meta">USC · Manuscript under review · 2026</p><h2 class="anchored">A Covariate-Dependent Hidden Markov Model for Characterizing Arbovirus Activity Dynamics Using Mosquito Abundance and Social Media Signals</h2><p>A latent-state framework for characterizing changes in arbovirus activity using mosquito abundance and social media signals.</p><details><summary>Methods and scope</summary><p>Covariate-dependent transition probabilities, hidden-state inference, temporal dynamics, mosquito abundance, and auxiliary population signals.</p></details><div class="tag-row"><span>Hidden Markov models</span><span>Bayesian modeling</span><span>Temporal data</span></div></div>
         </article>
 
         <article class="project-card reveal">
@@ -284,7 +418,7 @@ ul.task-list li input[type="checkbox"] {
 
         <article class="project-card reveal">
           <div class="project-image"><img src="assets/projects/ecg.svg" alt=""><span>Circadian and cardiac signals</span></div>
-          <div class="project-body"><p class="card-meta">Collaboration with the University of Warwick · 2025 to present</p><h2 class="anchored">Latent-State Modeling of Circadian Patterns in 24-Hour Electrocardiogram Signals</h2><p>Subject-specific modeling of circadian rhythm disruption and cardiac risk using 24-hour electrocardiogram recordings from the MUSIC cohort.</p><details><summary>Methods and scope</summary><p>Bayesian hidden Markov models, semi-Markov models, transition-probability summaries, latent-state features, and survival outcomes.</p></details><div class="tag-row"><span>Hidden Markov models</span><span>Electrocardiogram</span><span>Circadian rhythms</span></div></div>
+          <div class="project-body"><p class="card-meta">Collaborative cardiovascular research · 2025 to present</p><h2 class="anchored">Latent-State Modeling of Circadian Patterns in 24-Hour Electrocardiogram Signals</h2><p>Subject-specific modeling of circadian rhythm disruption and cardiac risk using 24-hour electrocardiogram recordings from the MUSIC cohort.</p><details><summary>Methods and scope</summary><p>Bayesian hidden Markov models, semi-Markov models, transition-probability summaries, latent-state features, and survival outcomes.</p></details><div class="tag-row"><span>Hidden Markov models</span><span>Electrocardiogram</span><span>Circadian rhythms</span></div></div>
         </article>
 
         <article class="project-card reveal">

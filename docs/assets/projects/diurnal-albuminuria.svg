@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Joint diurnal digital biomarkers</title>
+  <desc id="desc">Conceptual glucose, heart-rate, and physical-activity profiles aligned over a day.</desc>
+  <defs><linearGradient id="bg5" x1="0" x2="1"><stop stop-color="#0b1730"/><stop offset="1" stop-color="#152a45"/></linearGradient></defs>
+  <rect width="900" height="520" rx="28" fill="url(#bg5)"/>
+  <g fill="none" stroke-width="6"><path d="M105 165 C180 120 240 220 320 150 S465 115 545 170 S690 220 800 130" stroke="#4cc9f0"/><path d="M105 275 C170 235 250 320 325 260 S465 220 545 285 S680 315 800 245" stroke="#ff8b8b"/><path d="M105 385 C175 360 230 420 305 365 S465 330 550 390 S690 410 800 350" stroke="#94d2bd"/></g>
+  <g font-family="Arial, sans-serif" font-size="21"><text x="105" y="105" fill="#4cc9f0">glucose</text><text x="105" y="235" fill="#ff8b8b">heart rate</text><text x="105" y="345" fill="#94d2bd">physical activity</text><text x="700" y="466" fill="#c8d3e2">aligned diurnal time</text></g>
+  <path d="M100 430H810" stroke="#284664" stroke-width="3"/>
+</svg>

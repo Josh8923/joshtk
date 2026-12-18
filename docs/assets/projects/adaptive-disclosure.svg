@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Adaptive trial decisions and operational disclosure</title>
+  <desc id="desc">Conceptual stepwise sample-size path with an information-protection boundary.</desc>
+  <defs><linearGradient id="bg3" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1730"/><stop offset="1" stop-color="#152a4b"/></linearGradient></defs>
+  <rect width="900" height="520" rx="28" fill="url(#bg3)"/>
+  <g stroke="#284664" stroke-width="2"><path d="M95 420H815"/><path d="M95 420V80"/></g>
+  <path d="M105 365 H245 V315 H385 V250 H525 V205 H665 V145 H805" fill="none" stroke="#4cc9f0" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M105 132H805" stroke="#ff8b8b" stroke-width="3" stroke-dasharray="10 10"/>
+  <g fill="#94d2bd"><circle cx="245" cy="315" r="10"/><circle cx="385" cy="250" r="10"/><circle cx="525" cy="205" r="10"/><circle cx="665" cy="145" r="10"/></g>
+  <g font-family="Arial, sans-serif" fill="#c8d3e2"><text x="110" y="112" font-size="21">operational information boundary</text><text x="620" y="468" font-size="18">interim decisions</text><text x="32" y="76" font-size="18">planned enrollment</text><text x="286" y="350" font-size="20">stepwise adaptation</text></g>
+</svg>
