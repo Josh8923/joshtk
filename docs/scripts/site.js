@@ -92,9 +92,48 @@
     if (year) year.textContent = new Date().getFullYear();
   }
 
+  function installAmbientVideoControls() {
+    var buttons = Array.from(document.querySelectorAll("[data-video-toggle]"));
+    if (!buttons.length) return;
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    buttons.forEach(function (button) {
+      var video = document.getElementById(button.dataset.videoToggle);
+      if (!video) return;
+
+      function updateButton() {
+        var paused = video.paused;
+        button.textContent = paused ? "Play video" : "Pause video";
+        button.setAttribute("aria-pressed", paused ? "true" : "false");
+      }
+
+      if (reduceMotion) {
+        video.removeAttribute("autoplay");
+        video.pause();
+      }
+      updateButton();
+
+      button.addEventListener("click", function () {
+        if (video.paused) {
+          var playRequest = video.play();
+          if (playRequest && typeof playRequest.catch === "function") {
+            playRequest.catch(function () { updateButton(); });
+          }
+        } else {
+          video.pause();
+        }
+        updateButton();
+      });
+
+      video.addEventListener("play", updateButton);
+      video.addEventListener("pause", updateButton);
+    });
+  }
+
   function initializeSite() {
     installThemeToggle();
     installPublicationFilters();
+    installAmbientVideoControls();
     updateYear();
   }
 

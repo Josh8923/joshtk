@@ -205,11 +205,198 @@ ul.task-list li input[type="checkbox"] {
   <div class="page-shell">
     <p class="eyebrow">Research</p>
     <h1>Research</h1>
-    <p class="page-lede">I develop and apply statistical methods for clinical trials and complex biomedical data. The work below is organized by scientific purpose, with manuscript status shown inside the relevant research project rather than repeated as a separate entry.</p>
+    <p class="page-lede">Clinical trial methodology, functional and distributional data analysis, Bayesian latent-state and survival modeling, and neurostatistics for complex longitudinal, wearable, and clinical data.</p>
   </div>
 </header>
 
-<section class="page-section research-redesign">
+<section class="page-section research-v2">
+  <div class="page-shell">
+    <div class="research-pillars" aria-label="Research areas">
+      <a href="#clinical-trial-methodology"><span>01</span><h2>Clinical Trial Methodology and Estimands</h2><p>Adaptive designs, sample-size re-estimation, functional endpoints, intercurrent events, and treatment-effect estimands.</p></a>
+      <a href="#bayesian-survival"><span>02</span><h2>Bayesian Latent-State and Survival Modeling</h2><p>Hidden and semi-Markov models, competing risks, recurrent events, interval censoring, and cause-specific survival.</p></a>
+      <a href="#functional-longitudinal"><span>03</span><h2>Functional, Distributional, and Longitudinal Data Analysis</h2><p>Methods that preserve temporal structure, distributional shape, within-person variability, and multivariate trajectories.</p></a>
+      <a href="#neuro-digital-health"><span>04</span><h2>Neurostatistics, Digital Biomarkers, and Collaborative Health Research</h2><p>Neuroimaging, cognition, genomics, wearable-derived biomarkers, Alzheimer’s disease, and collaborative biomedical studies.</p></a>
+    </div>
+
+    <nav class="research-index research-index-sticky" aria-label="Research page sections">
+      <a href="#clinical-trial-methodology">Clinical trials</a>
+      <a href="#bayesian-survival">Bayesian and survival</a>
+      <a href="#functional-longitudinal">Functional and longitudinal data</a>
+      <a href="#neuro-digital-health">Neurostatistics and digital health</a>
+      <a href="#research-archive-v2">Research archive</a>
+    </nav>
+
+    <section class="research-theme-block" id="clinical-trial-methodology">
+      <div class="research-section-heading">
+        <div><p class="eyebrow">Research area 01</p><h2 class="anchored">Clinical Trial Methodology and Estimands</h2></div>
+        <p>Methodological research on interim decision-making, operational information protection, functional endpoints, and post-randomization events in clinical trials.</p>
+      </div>
+      <div class="research-feature-grid">
+        <article class="research-feature feature-wide">
+          <figure class="research-visual"><img src="assets/projects/adaptive-disclosure.svg" alt="Conceptual stepwise sample-size path and operational information boundary"><figcaption>Adaptive decisions and information protection</figcaption></figure>
+          <div class="research-feature-copy">
+            <p class="research-status">Pharmaceutical research · 2026</p>
+            <h3 class="anchored">Adaptive Clinical-Trial Design and Sample-Size Re-estimation</h3>
+            <p>A simulation-based research program comparing fixed, group-sequential, sample-size re-estimation, hybrid, and enrichment strategies under common clinical-development assumptions.</p>
+            <div class="research-output">
+              <span>Methodological manuscript in preparation</span>
+              <strong>Operational Information Disclosure in Adaptive Clinical Trials: An Information-Theoretic Framework for Stepwise Sample-Size Re-estimation</strong>
+              <p>Research on how operationally visible sample-size changes may reveal confidential interim information, with stepwise rules designed to balance information protection and enrollment efficiency.</p>
+            </div>
+            <div class="tag-row"><span>Adaptive clinical trials</span><span>Sample-size re-estimation</span><span>Information disclosure</span></div>
+          </div>
+        </article>
+
+        <article class="research-feature">
+          <figure class="research-visual"><img src="assets/projects/functional-endpoints.svg" alt="Conceptual functional endpoint trajectories with an intercurrent event"><figcaption>Functional endpoints and intercurrent events</figcaption></figure>
+          <div class="research-feature-copy">
+            <p class="research-status">Ongoing methodological research</p>
+            <h3 class="anchored">Estimating Treatment Effects on Functional Outcomes with Intercurrent Events in Randomized Trials</h3>
+            <p>Methodological research on curve-valued trial endpoints when treatment discontinuation, rescue therapy, or another intercurrent event changes the observed trajectory. The work considers hypothetical, treatment-policy, and while-on-treatment estimand strategies.</p>
+            <div class="tag-row"><span>Functional endpoints</span><span>Estimands</span><span>Intercurrent events</span></div>
+          </div>
+        </article>
+
+        <article class="research-context-card">
+          <p class="eyebrow">Related methods</p>
+          <h3>Additional clinical-trial research</h3>
+          <p>Earlier work includes Bayesian adaptive dose finding, individualized treatment-effect estimation, recurrent-event estimands, and survival analysis under interval censoring. Full titles and public outputs appear in the research archive below.</p>
+          <a class="text-link" href="#research-archive-v2">View related research ↘</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="research-theme-block" id="bayesian-survival">
+      <div class="research-section-heading">
+        <div><p class="eyebrow">Research area 02</p><h2 class="anchored">Bayesian Latent-State and Survival Modeling</h2></div>
+        <p>Methods for time-varying states, recurrent and terminal events, competing causes of failure, and temporally structured clinical measurements.</p>
+      </div>
+      <div class="research-feature-grid">
+        <article class="research-feature">
+          <figure class="research-visual"><img src="assets/projects/mosquito-hmm-public.svg" alt="Conceptual surveillance signals and changing arbovirus activity states"><figcaption>Surveillance signals and latent activity states</figcaption></figure>
+          <div class="research-feature-copy">
+            <p class="research-status status-review">Manuscript under review</p>
+            <h3 class="anchored">A Covariate-Dependent Hidden Markov Model for Characterizing Arbovirus Activity Dynamics Using Mosquito Abundance and Social Media Signals</h3>
+            <p>A covariate-dependent hidden Markov model for characterizing transitions in arbovirus activity using longitudinal virus surveillance, mosquito abundance, and mosquito-related social media signals.</p>
+            <div class="tag-row"><span>Bayesian modeling</span><span>Hidden Markov models</span><span>Arbovirus surveillance</span></div>
+          </div>
+        </article>
+
+        <article class="research-feature">
+          <figure class="research-visual"><img src="assets/projects/music-mortality.svg" alt="Conceptual heart-rate states and cause-specific event pathways"><figcaption>Heart-rate states and cause-specific mortality</figcaption></figure>
+          <div class="research-feature-copy">
+            <p class="research-status">Ongoing research project</p>
+            <h3 class="anchored">Hidden Markov and Functional Cox Modeling of Daily Heart Rate and Cause-Specific Mortality in Chronic Heart Failure</h3>
+            <p>Combines patient-specific hidden Markov models with cause-specific and functional Cox regression to examine whether daily heart-rate states and their timing are associated with sudden cardiac death and pump-failure death in the MUSIC cohort.</p>
+            <div class="tag-row"><span>Hidden Markov models</span><span>Functional survival analysis</span><span>Chronic heart failure</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="research-theme-block" id="functional-longitudinal">
+      <div class="research-section-heading">
+        <div><p class="eyebrow">Research area 03</p><h2 class="anchored">Functional, Distributional, and Longitudinal Data Analysis</h2></div>
+        <p>Analysis of high-frequency biomedical measurements while preserving timing, intensity, variability, distributional shape, and dependence across repeated observations.</p>
+      </div>
+      <div class="research-feature-grid">
+        <article class="research-feature">
+          <figure class="research-visual"><img src="assets/projects/wearable-dementia.svg" alt="Conceptual 24-hour heart-rate and daily step profiles"><figcaption>Wearable-derived heart-rate and activity profiles</figcaption></figure>
+          <div class="research-feature-copy">
+            <p class="research-status">Manuscript in preparation</p>
+            <h3 class="anchored">Heart-Rate Dynamics and Daily Step Patterns in Dementia and Mild Cognitive Impairment in the All of Us Research Program</h3>
+            <p>Examines how 24-hour heart-rate and step-count profiles, signal intensity, and within-person variability are associated with diagnosis-defined dementia and mild cognitive impairment among adults aged 50 years and older.</p>
+            <div class="tag-row"><span>Functional data analysis</span><span>Wearable data</span><span>Digital biomarkers</span></div>
+            <div class="card-links"><a href="https://allofus.nih.gov/" target="_blank" rel="noreferrer">All of Us Research Program ↗</a></div>
+          </div>
+        </article>
+
+        <article class="research-feature">
+          <figure class="research-visual"><img src="assets/projects/diurnal-albuminuria.svg" alt="Conceptual glucose, heart-rate, and physical-activity profiles"><figcaption>Joint diurnal biomarker profiles</figcaption></figure>
+          <div class="research-feature-copy">
+            <p class="research-status">Manuscript in preparation</p>
+            <h3 class="anchored">Joint Diurnal Glucose, Heart Rate, and Physical Activity Profiles as Candidate Digital Biomarkers of Albuminuria Across the Type 2 Diabetes Spectrum</h3>
+            <p>Investigates whether seven-day diurnal glucose, heart-rate, and physical-activity profiles are associated with albuminuria using joint functional regression and functional principal component analysis.</p>
+            <div class="tag-row"><span>Multivariate functional data</span><span>Digital biomarkers</span><span>Albuminuria</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="research-theme-block" id="neuro-digital-health">
+      <div class="research-section-heading">
+        <div><p class="eyebrow">Research area 04</p><h2 class="anchored">Neurostatistics, Digital Biomarkers, and Collaborative Health Research</h2></div>
+        <p>Applied and collaborative research involving neurocognitive outcomes, genomics, wearable-derived measurements, aging, Alzheimer’s disease, and longitudinal health data.</p>
+      </div>
+      <div class="research-feature-grid">
+        <article class="research-feature">
+          <figure class="research-visual"><img src="assets/projects/all-of-us-genomics.svg" alt="Conceptual genomic and neurocognitive research graphic"><figcaption>Genomic variation and neurocognitive health</figcaption></figure>
+          <div class="research-feature-copy">
+            <p class="research-status">CHQ Junior Scholar research · 2026 to 2027</p>
+            <h3 class="anchored">Genomic Variation Associated With Alzheimer’s Disease and Neurocognitive Dysfunction in the All of Us Research Program</h3>
+            <p>Research examining genomic variation associated with Alzheimer’s disease and neurocognitive dysfunction under the mentorship of Kesheng Wang, PhD, and Xueying Yang, PhD.</p>
+            <div class="tag-row"><span>Genomics</span><span>Alzheimer’s disease</span><span>Neurocognitive health</span></div>
+            <div class="card-links"><a href="https://chq.sc.edu/junior-scholar-program/" target="_blank" rel="noreferrer">CHQ Junior Scholar Program ↗</a><a href="https://allofus.nih.gov/" target="_blank" rel="noreferrer">All of Us Research Program ↗</a></div>
+          </div>
+        </article>
+
+        <article class="research-feature">
+          <figure class="research-visual"><img src="assets/projects/icings-fam-dyads.svg" alt="Conceptual survivor and care-partner dyad graphic"><figcaption>Survivor and care-partner dyadic outcomes</figcaption></figure>
+          <div class="research-feature-copy">
+            <p class="research-status">Collaborative biostatistics · 2026 to present</p>
+            <h3 class="anchored">Integrating Community-Based Intervention Under Nurse Guidance With Families: COVID-19 Survivor and Care-Partner Dyadic Research</h3>
+            <p>Serving as an assistant biostatistician for the iCINGS FAM study in the College of Nursing, with analyses focused on survivor and care-partner dyads, family functioning, quality of life, chronic-disease management, and recovery following COVID-19.</p>
+            <div class="tag-row"><span>Dyadic data</span><span>Longitudinal outcomes</span><span>COVID-19 recovery</span></div>
+            <div class="card-links"><a href="https://sc.edu/study/colleges_schools/nursing/research/current_research/icingsfam.php" target="_blank" rel="noreferrer">Official study page ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="research-theme-block research-archive-v2" id="research-archive-v2">
+      <div class="research-section-heading">
+        <div><p class="eyebrow">Earlier and continuing work</p><h2 class="anchored">Research Archive</h2></div>
+        <p>Completed and continuing projects are listed once. Links identify the specific public resource rather than using a generic label.</p>
+      </div>
+      <div class="archive-card-grid">
+        <article class="archive-card">
+          <img src="assets/projects/recurrent-events.png" alt="Recurrent-event methodology graphic">
+          <div><span>Clinical-trial methodology</span><h3>Orthogonal Estimation of Recurrent Event Treatment Effects in the Presence of Terminal Events Under Covariate-Adaptive Randomization</h3><p>Survival-standardized estimands and influence-function-based inference for recurrent outcomes affected by a terminal event.</p><div class="card-links"><a href="https://drive.google.com/file/d/1aC86ZGDGAsAY_9rqKewwN1mkN_UC_NDX/view?usp=drive_link" target="_blank" rel="noreferrer">Project overview ↗</a><a href="https://arxiv.org/html/2410.24163v3" target="_blank" rel="noreferrer">Related methodological paper ↗</a></div></div>
+        </article>
+        <article class="archive-card">
+          <img src="assets/projects/interval-censoring.png" alt="Interval-censored survival analysis graphic">
+          <div><span>Survival methodology</span><h3>Robust Survival Estimation Under Interval Censoring: Expectation-Maximization and Bayesian Accelerated Failure Time Assessment via Simulation and Application</h3><p>Comparative assessment of distribution-free, parametric, and Bayesian survival estimators under interval censoring.</p><div class="card-links"><a href="https://arxiv.org/html/2509.02634v1" target="_blank" rel="noreferrer">Read the preprint ↗</a></div></div>
+        </article>
+        <article class="archive-card">
+          <img src="assets/projects/neuroimaging.png" alt="Brain imaging research graphic">
+          <div><span>Neuroimaging and competing risks</span><h3>Timing of First Neuroimaging in Alzheimer’s Disease: A Competing-Risk Analysis of Genetic, Cognitive, and Demographic Determinants</h3><p>Competing-risk analysis of time to first magnetic resonance imaging or positron emission tomography scan.</p><div class="card-links"><a href="https://rxdow6-josh-korley.shinyapps.io/shinny_app/" target="_blank" rel="noreferrer">Interactive research tool ↗</a><a href="https://drive.google.com/file/d/1_JqnlBQhP_CJpEvWiwIIXeMrkwe__jv5/view?usp=sharing" target="_blank" rel="noreferrer">Presentation slides ↗</a></div></div>
+        </article>
+        <article class="archive-card">
+          <img src="assets/projects/physical-activity.svg" alt="Physical activity distribution graphic">
+          <div><span>Functional and distributional data</span><h3>Exploring the Association Between Daily Distributional Patterns of Physical Activity and Cognitive Impairment Among Older Adults in the National Health and Aging Trends Study Round 11</h3><p>Functional and distributional analysis of daily activity patterns and cognitive impairment among older adults.</p><div class="card-links"><a href="publications.html" rel="noreferrer">View scholarly status ↗</a></div></div>
+        </article>
+        <article class="archive-card">
+          <img src="assets/projects/psoriasis.png" alt="Adaptive dose-finding research graphic">
+          <div><span>Adaptive clinical trials</span><h3>Bayesian Adaptive Dose Finding in a Phase II Psoriasis Trial Under Missing Data and Intercurrent Events</h3><p>Adaptive dose selection and decision reliability under realistic missing-data and intercurrent-event settings.</p><div class="card-links"><a href="https://drive.google.com/file/d/1YEkaC1MmaK_5HWHmnN7e8gxvXVzBD5xe/view?usp=sharing" target="_blank" rel="noreferrer">Project poster ↗</a><a href="https://events.stat.uconn.edu/SIP2025/posters2025.html" target="_blank" rel="noreferrer">Conference poster listing ↗</a></div></div>
+        </article>
+        <article class="archive-card">
+          <img src="assets/projects/prostate.png" alt="Individualized treatment-effect research graphic">
+          <div><span>Oncology and causal survival</span><h3>Individualized Treatment Effects in Advanced Prostate Cancer: A Causal-Survival Modeling Approach to Risk-Guided Therapy</h3><p>Causal-survival analysis of treatment-effect heterogeneity for risk-guided therapy in advanced prostate cancer.</p><div class="card-links"><a href="https://arxiv.org/abs/2508.16894" target="_blank" rel="noreferrer">Read the preprint ↗</a><a href="https://drive.google.com/file/d/1k0xkbo2NvVKXhuJaR6ogImU0DpjHYqJG/view?usp=sharing" target="_blank" rel="noreferrer">Project overview ↗</a></div></div>
+        </article>
+        <article class="archive-card">
+          <img src="assets/projects/lung.jpg" alt="Lung cancer mortality research graphic">
+          <div><span>Population health and time series</span><h3>Evaluation of Time Series Forecasting Models for Predicting Lung Cancer Mortality Rates in the United States: A Comparison With Altuhaifa (2023) Study</h3><p>Comparative evaluation of time-series models for forecasting lung cancer mortality in the United States.</p><div class="card-links"><a href="https://arxiv.org/abs/2508.16052" target="_blank" rel="noreferrer">Read the preprint ↗</a><a href="https://drive.google.com/file/d/1RFPNQ0ctz2Zea-7nzTEO_7yNASjlMVhE/view?usp=sharing" target="_blank" rel="noreferrer">Project overview ↗</a></div></div>
+        </article>
+        <article class="archive-card">
+          <img src="assets/projects/longitudinal.png" alt="Longitudinal health-outcome research graphic">
+          <div><span>Longitudinal data analysis</span><h3>Longitudinal Modeling of Antiretroviral Therapy and CD4 Trajectories in Human Immunodeficiency Virus Research</h3><p>Related investigations of treatment response, small samples, and unbalanced longitudinal designs.</p><div class="card-links"><a href="https://drive.google.com/file/d/1ecNOPwr_wPABnQ4uFG3by2b46Ino-ZJ_/view?usp=sharing" target="_blank" rel="noreferrer">Longitudinal analysis ↗</a><a href="https://drive.google.com/file/d/1bMr6XSYoqPTzmEmTaCPri5JieLxC9Wu0/view?usp=sharing" target="_blank" rel="noreferrer">Method-comparison analysis ↗</a></div></div>
+        </article>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section class="page-section research-redesign" hidden aria-hidden="true">
   <div class="page-shell">
     <div class="research-domains" aria-label="Research areas">
       <article><span>01</span><h2 class="anchored">Trials and event-time outcomes</h2><p>Adaptive designs, functional endpoints, survival analysis, recurrent events, interval censoring, and estimands.</p></article>
